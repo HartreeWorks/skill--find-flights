@@ -1,0 +1,358 @@
+{
+ "title": "San Francisco to London flights",
+ "subtitle": "One way · Fri 18 Dec 2026 (16–20 Dec searched) · 1 adult · Google Flights fares on 1 Dec 2026, not cross-checked on Skyscanner · time valued at €50 (£43) an hour",
+ "date": "2026-12-18",
+ "currency": "£",
+ "value_per_hour": 43,
+ "zones": {
+  "from": "San Francisco",
+  "to": "London"
+ },
+ "need": {
+  "label": "London by Sun 20 Dec",
+  "by": "2026-12-20T00:00:00+00:00"
+ },
+ "prefs": {
+  "depart_after": "10:00",
+  "depart_earliest": "07:00"
+ },
+ "recommendation": {
+  "headline": "United UA 901 nonstop, Fri 18 Dec",
+  "total": "£1,333, Economy, checked bag included",
+  "body": "The only nonstop that leaves after midday and lands early: 12:50 from SFO, Heathrow at 07:25 on Saturday. Premium Economy isn't on sale on this flight. If the trip can end on Wed 16 Dec, the same flight in Premium Economy is £1,354."
+ },
+ "options": [
+  {
+   "pick": true,
+   "segments": [
+    {
+     "flight": "UA 901",
+     "airline": "United",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "from": "SFO",
+     "to": "LHR",
+     "dep": "2026-12-18T12:50-08:00",
+     "arr": "2026-12-19T07:25+00:00",
+     "aircraft": "Boeing 787",
+     "legroom": "31 in",
+     "cabin": "Economy"
+    }
+   ],
+   "fare": "Economy",
+   "price": 1333,
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": "1 free"
+   },
+   "seat": {
+    "choice": "free"
+   },
+   "terms": {
+    "change": "free",
+    "refund": "none"
+   },
+   "upgrade": {
+    "from": "Economy",
+    "from_price": 1333,
+    "to": "Economy Plus",
+    "to_price": 1567,
+    "verdict": "ask"
+   },
+   "verdict": "Nonstop with the best timing of the day. Economy Plus is extra legroom, not Premium Economy.",
+   "book": {
+    "where": "United",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 52,
+    "by": "Elizabeth line"
+   }
+  },
+  {
+   "segments": [
+    {
+     "flight": "UA 930",
+     "airline": "United",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "from": "SFO",
+     "to": "LHR",
+     "dep": "2026-12-18T16:40-08:00",
+     "arr": "2026-12-19T11:15+00:00",
+     "aircraft": "Boeing 787",
+     "legroom": "31 in",
+     "cabin": "Economy"
+    }
+   ],
+   "fare": "Economy",
+   "price": 1448,
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": "1 free"
+   },
+   "seat": {
+    "choice": "free"
+   },
+   "terms": {
+    "change": "free",
+    "refund": "none"
+   },
+   "upgrade": {
+    "from": "Economy",
+    "from_price": 1448,
+    "to": "Economy Plus",
+    "to_price": 1681,
+    "verdict": "ask"
+   },
+   "verdict": "Four more hours in the Bay Area on Friday; lands late morning.",
+   "book": {
+    "where": "United",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 51,
+    "by": "Elizabeth line"
+   }
+  },
+  {
+   "segments": [
+    {
+     "flight": "VS 20",
+     "airline": "Virgin Atlantic",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/VS.png",
+     "from": "SFO",
+     "to": "LHR",
+     "dep": "2026-12-18T16:40-08:00",
+     "arr": "2026-12-19T10:55+00:00",
+     "aircraft": "Boeing 787",
+     "legroom": "31 in",
+     "cabin": "Economy",
+     "often_delayed": true
+    }
+   ],
+   "fare": "Economy Classic",
+   "price": 1763,
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": "1 free"
+   },
+   "seat": {
+    "choice": "free"
+   },
+   "terms": {
+    "change": "free",
+    "refund": "none"
+   },
+   "verdict": "Virgin's daily nonstop, into Heathrow Terminal 3.",
+   "book": {
+    "where": "Virgin Atlantic",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 54,
+    "by": "Elizabeth line"
+   }
+  },
+  {
+   "segments": [
+    {
+     "flight": "AA 1207",
+     "airline": "American",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "from": "SFO",
+     "to": "DFW",
+     "to_name": "Dallas Fort Worth (DFW)",
+     "dep": "2026-12-18T09:00-08:00",
+     "arr": "2026-12-18T14:36-06:00",
+     "aircraft": "Airbus A321",
+     "legroom": "30 in",
+     "cabin": "Economy"
+    },
+    {
+     "flight": "AA 50",
+     "airline": "American",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+     "from": "DFW",
+     "to": "LHR",
+     "dep": "2026-12-18T15:50-06:00",
+     "arr": "2026-12-19T06:50+00:00",
+     "aircraft": "Boeing 777",
+     "cabin": "Premium Economy"
+    }
+   ],
+   "fare": "Premium Economy",
+   "fare_note": "Atlantic leg",
+   "price": 1461,
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": "2 free"
+   },
+   "seat": {
+    "choice": "free"
+   },
+   "terms": {
+    "change": "free",
+    "refund": "none"
+   },
+   "upgrade": {
+    "from": "Main Cabin",
+    "from_price": 1248,
+    "to": "Premium Economy",
+    "to_price": 1461,
+    "verdict": "taken"
+   },
+   "verdict": "The cheapest way to sleep in Premium Economy on 18 Dec. One ticket, so American rebooks you if the first flight runs late.",
+   "book": {
+    "where": "American Airlines",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAnABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAnABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 52,
+    "by": "Elizabeth line"
+   }
+  },
+  {
+   "segments": [
+    {
+     "flight": "AS 610",
+     "airline": "Alaska",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+     "from": "SFO",
+     "to": "MCO",
+     "to_name": "Orlando (MCO)",
+     "dep": "2026-12-18T07:27-08:00",
+     "arr": "2026-12-18T15:44-05:00",
+     "aircraft": "Boeing 737",
+     "legroom": "31 in",
+     "cabin": "Economy"
+    },
+    {
+     "flight": "BA 2036",
+     "airline": "British Airways",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+     "from": "MCO",
+     "to": "LGW",
+     "dep": "2026-12-18T18:10-05:00",
+     "arr": "2026-12-19T07:30+00:00",
+     "aircraft": "Boeing 777",
+     "legroom": "31 in",
+     "cabin": "Economy",
+     "often_delayed": true
+    }
+   ],
+   "fare": "Economy",
+   "fare_note": "fare type not shown",
+   "price": 866,
+   "extras": [
+    {
+     "label": "checked bag",
+     "price": 66
+    }
+   ],
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": 66
+   },
+   "terms": {},
+   "verdict": "Cheapest, but via Orlando with a 07:27 start, and Gatwick is no quicker into central London than Heathrow.",
+   "book": {
+    "where": "American Airlines",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAXABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 61,
+    "by": "train to Victoria, then bus"
+   }
+  },
+  {
+   "segments": [
+    {
+     "flight": "UA 901",
+     "airline": "United",
+     "logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+     "from": "SFO",
+     "to": "LHR",
+     "dep": "2026-12-16T12:50-08:00",
+     "arr": "2026-12-17T07:25+00:00",
+     "aircraft": "Boeing 787",
+     "cabin": "Premium Economy"
+    }
+   ],
+   "fare": "Premium Economy",
+   "price": 1354,
+   "bags": {
+    "cabin": "Cabin bag",
+    "checked": "2 free"
+   },
+   "seat": {
+    "choice": "free"
+   },
+   "terms": {
+    "change": "free",
+    "refund": "none"
+   },
+   "upgrade": {
+    "from": "Economy",
+    "from_price": 921,
+    "to": "Premium Economy",
+    "to_price": 1354,
+    "verdict": "chosen"
+   },
+   "verdict": "Two days earlier, so the stay ends Wed 16 Dec and two hotel nights drop off. Economy on this date is £921.",
+   "book": {
+    "where": "United",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE2agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAnABmAEC&tfu=EgIIAQ"
+   },
+   "links": [
+    {
+     "label": "Search on Google Flights",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhonEgoyMDI2LTEyLTE2agcIARIDU0ZPcgcIARIDTEhScgcIARIDTEdXQAFIAnABmAEC&tfu=EgIIAQ"
+    }
+   ],
+   "ground_after": {
+    "minutes": 54,
+    "by": "Elizabeth line"
+   }
+  }
+ ],
+ "also": [
+  "American + BA 66 via Philadelphia, 18 Dec: listed at £1,094, but £2,729 when priced.",
+  "United via Washington Dulles, 18 Dec: £1,009 in Economy, with a 7-hour connection.",
+  "British Airways BA 284 nonstop in Premium Economy, 18 Dec: £3,473.",
+  "UA 901 on Sun 20 Dec: £887 in Economy, but lands Mon 21 Dec.",
+  "Business class nonstop, 18 Dec: from £7,223 (UA 901)."
+ ],
+ "ground": {
+  "to": "central London",
+  "exit_minutes": 60
+ }
+}
